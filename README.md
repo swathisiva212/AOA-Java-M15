@@ -517,7 +517,8 @@ public class GardenFlowerPlanner {
 
 ## Output:
 
-<img width="509" height="554" alt="image" src="https://github.com/user-attachments/assets/ec94ee3c-fe5f-4efc-9a20-134d5d094958" />
+<img width="632" height="647" alt="image" src="https://github.com/user-attachments/assets/4367c0c0-5fa6-43da-8f6a-83dbf5b3ba68" />
+
 
 ---
 
@@ -532,6 +533,7 @@ To write a Java program to for given constraints.
 Boruvka's Algorithm - Minimum Spanning Tree
 
 Find the MST using Boruvka's Algorithm for a weighted undirected graph.
+
 <img width="292" height="235" alt="image" src="https://github.com/user-attachments/assets/06246b27-37a9-40a8-bd7a-37a1d5187cd1" />
 
 ## Algorithm:
