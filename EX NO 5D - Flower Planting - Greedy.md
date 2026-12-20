@@ -114,7 +114,8 @@ public class GardenFlowerPlanner {
 
 ## Output:
 
-<img width="509" height="554" alt="image" src="https://github.com/user-attachments/assets/ec94ee3c-fe5f-4efc-9a20-134d5d094958" />
+<img width="632" height="647" alt="image" src="https://github.com/user-attachments/assets/5aa5510a-1ef3-4809-8033-f9bf1a92c0f2" />
+
 
 ---
 
